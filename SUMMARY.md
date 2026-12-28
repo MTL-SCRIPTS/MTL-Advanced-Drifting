@@ -1,0 +1,15 @@
+# Table of contents
+
+* [MTL-Advanced-Drifting](README.md)
+  * [Requirements](docs/requirements.md)
+  * [Installation](docs/installation.md)
+  * [shared](docs/shared/README.md)
+    * [config.lua](docs/shared/config.md)
+    * [leveling.lua](docs/shared/leveling.md)
+    * [milestones.lua](docs/shared/milestones.md)
+    * [challenges.lua](docs/shared/challenges.md)
+    * [meetspot.lua](docs/shared/meetspot.md)
+    * [peds.lua](docs/shared/peds.md)
+    * [missionzones.lua](docs/shared/missionzones.md)
+  * [commands](docs/commands.md)
+  * [Integrations](docs/integrations.md)
